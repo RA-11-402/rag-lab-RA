@@ -1,0 +1,1 @@
+{"id":"q001","question":"What ports are required for the sample service?","expected_evidence":[{"doc_id":"sample_doc","must_contain":["443","8443"]}],"reference_answer":"Ports 443 and 8443 are required for the sample service."}

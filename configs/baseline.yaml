@@ -1,0 +1,23 @@
+seed: 42
+chunking:
+  size: 300
+  overlap: 50
+embeddings:
+  model: hash-384
+  dim: 384
+retrieval:
+  k: 5
+  filters: {}
+hybrid:
+  enabled: false
+  bm25_weight: 0.5
+  vector_weight: 0.5
+rerank:
+  enabled: false
+  top_n: 20
+answering:
+  grounded_strict: true
+  max_sentences: 4
+costs:
+  input_per_1k: 0.0
+  output_per_1k: 0.0
